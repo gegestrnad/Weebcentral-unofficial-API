@@ -1,0 +1,28 @@
+# Build / venv artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Local env
+.env
+.env.local
+
+# Local data (SQLite cache + recon snapshots)
+data/
+recon/
+
+# OS
+.DS_Store
+Thumbs.db
